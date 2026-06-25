@@ -2,29 +2,46 @@
   "id": "casa-preta",
   "name": "Casa Preta",
   "version": "1.9.16",
-  "description": "Casa Preta é um aplicativo Android para desativar e gerenciar aplicativos do sistema e de usuário. Ele utiliza Shizuku para realizar operações avançadas sem necessidade de root, permitindo desativar apps com segurança.",
-  "longDescription": "Casa Preta é um aplicativo Android para desativar e gerenciar aplicativos do sistema e de usuário. Ele utiliza Shizuku para realizar operações avançadas sem necessidade de root, permitindo desativar apps com segurança. Esta versão 1.9.16 traz melhorias de estabilidade e correções de bugs.",
+  "description": "App Android para desativar e gerenciar apps do sistema e de usuário via Shizuku, sem necessidade de root.",
+  "longDescription": "Casa Preta é um aplicativo Android focado em desativar e gerenciar aplicativos do sistema e aplicativos instalados pelo usuário. Ele utiliza o Shizuku para realizar operações avançadas sem necessidade de root, permitindo desativar, ocultar, congelar e reativar apps com segurança e de forma reversível.\n\nPrincipais recursos:\n\n• Desativar apps do sistema e apps de usuário sem root\n• Integração nativa com Shizuku para operações privilegiadas\n• Interface limpa organizada por categoria (sistema, usuário, desativados)\n• Busca rápida por nome de pacote ou nome exibido\n• Ações em lote (selecionar vários apps de uma vez)\n• Backup e restauração do estado dos apps\n• Modo escuro nativo seguindo Material You\n\nCasos de uso típicos:\n\n• Remover bloatware pré-instalado sem precisar de root\n• Congelar apps que consomem bateria em segundo plano\n• Ocultar apps do sistema que você não usa\n• Reativar apps desativados por engano\n\nComo usar:\n\n1. Instale e ative o Shizuku no dispositivo\n2. Conceda a permissão de acesso ao Shizuku ao Casa Preta\n3. Selecione os apps que deseja desativar/reativar\n4. Confirme a operação\n\nEsta versão 1.9.16 traz melhorias de estabilidade, correções de bugs e melhor suporte a versões recentes do Android.",
   "icon": "icons/casa-preta.png",
-  "file": "https://github.com/kardeiro/HailFiles-Database/releases/download/v1.0.0/casa-preta-1.9.16.apk",
+  "file": "https://buzzheavier.com/6vsp9bhphgvp",
+  "mirrors": [
+    {
+      "id": "buzzheavier",
+      "label": "BuzzHeavier",
+      "url": "https://buzzheavier.com/6vsp9bhphgvp",
+      "type": "direct"
+    },
+    {
+      "id": "gofile",
+      "label": "Gofile",
+      "url": "https://gofile.io/d/vIqpKl",
+      "type": "direct"
+    }
+  ],
   "size": "2.2 MB",
   "category": "apps",
   "updated": "2025-06-25",
   "author": "Casa Preta",
   "downloads": 0,
-  "minAndroid": "Android 5.0+",
+  "minAndroid": "Android 8.0+",
+  "requiresShizuku": true,
   "permissions": [
     "Acesso à internet",
-    "Armazenamento interno",
-    "Manter dispositivo ativo"
+    "Consultar todos os pacotes instalados",
+    "Acesso ao Shizuku",
+    "Foreground service"
   ],
   "changelog": [
     {
       "version": "1.9.16",
       "date": "2025-06-25",
       "changes": [
-        "Correções de estabilidade",
-        "Melhoria no desempenho de carregamento de mídia",
-        "Atualização de dependências internas"
+        "Correções de estabilidade ao operar com Shizuku",
+        "Melhoria no desempenho da lista de apps instalados",
+        "Suporte a versões recentes do Android",
+        "Correção de crash ao reativar apps em lote"
       ]
     }
   ],
@@ -37,7 +54,11 @@
     "gerenciador",
     "sistema",
     "desativar apps",
-    "no root"
+    "no root",
+    "bloatware",
+    "congelar apps"
   ],
-  "language": "Português"
+  "language": "Português",
+  "website": "",
+  "sourceCode": ""
 }

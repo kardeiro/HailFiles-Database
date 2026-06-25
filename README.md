@@ -60,13 +60,28 @@ Mesmo com 1.000 apps no banco, o usuário que só abre a home baixa ~1 MB (`inde
   "description": "Descrição curta (1 linha).",
   "longDescription": "Descrição longa, vários parágrafos. Suporta quebra de linha \\n.",
   "icon": "icons/casa-preta.png",
-  "file": "https://github.com/kardeiro/HailFiles-Database/releases/download/v1.0.0/casa-preta-1.9.16.apk",
+  "file": "https://buzzheavier.com/...",
+  "mirrors": [
+    {
+      "id": "buzzheavier",
+      "label": "BuzzHeavier",
+      "url": "https://buzzheavier.com/...",
+      "type": "direct"
+    },
+    {
+      "id": "gofile",
+      "label": "Gofile",
+      "url": "https://gofile.io/d/...",
+      "type": "direct"
+    }
+  ],
   "size": "2.2 MB",
   "category": "apps",
   "updated": "2025-06-25",
   "author": "Casa Preta",
   "downloads": 0,
-  "minAndroid": "Android 5.0+",
+  "minAndroid": "Android 8.0+",
+  "requiresShizuku": true,
   "permissions": ["Internet", "Armazenamento"],
   "changelog": [
     {
@@ -80,13 +95,17 @@ Mesmo com 1.000 apps no banco, o usuário que só abre a home baixa ~1 MB (`inde
     "screenshots/casa-preta-2.png"
   ],
   "tags": ["multimídia", "filmes"],
-  "language": "Português"
+  "language": "Português",
+  "website": "",
+  "sourceCode": ""
 }
 ```
 
 ## Onde hospedar os APKs?
 
-O campo `file` em `apps/<id>.json` aceita **qualquer URL HTTPS pública**. Recomendações:
+O campo `file` em `apps/<id>.json` aceita **qualquer URL HTTPS pública**. Para redundância, use também o campo `mirrors` (array de objetos `{id, label, url, type}`) — a UI mostra um botão primário para `file` e botões secundários para cada mirror.
+
+Recomendações de hosts:
 
 1. **GitHub Releases** deste mesmo repo (`HailFiles-Database`):
    - Vantagem: tudo no mesmo lugar, versionamento automático
@@ -95,7 +114,10 @@ O campo `file` em `apps/<id>.json` aceita **qualquer URL HTTPS pública**. Recom
    - Vantagem: separa binários de metadados
 3. **CDN externa** (Cloudflare R2, Backblaze B2, AWS S3, Bunny CDN):
    - Vantagem: melhor performance global, sem rate limit
-   - Necessário para volumes muito grandes
+4. **File sharing services** (BuzzHeavier, Gofile, Mega, etc.):
+   - Vantagem: gratuitos, sem setup
+   - Desvantagem: links podem expirar, rate limits, anúncios
+   - Recomendado usar 2+ serviços como mirrors para redundância
 
 **Nunca commite APKs neste repo.** Use URLs externas.
 

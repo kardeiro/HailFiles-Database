@@ -247,20 +247,48 @@ Para começar, use **GitHub Releases** — é grátis e suficiente para a maiori
 | `name` | string | ✅ | Nome exibido |
 | `version` | string | ✅ | Versão |
 | `description` | string | ✅ | Descrição curta (lista) |
-| `longDescription` | string | ➖ | Descrição longa (detalhes) |
+| `longDescription` | string | ➖ | Descrição longa (detalhes). Suporta `\n` |
 | `icon` | string | ✅ | `icons/<id>.png` |
-| `file` | string (URL) | ✅ | URL externa do APK |
+| `file` | string (URL) | ✅ | URL externa do APK (botão primário) |
+| `mirrors` | object[] | ➖ | Lista de mirrors: `{id, label, url, type}` |
 | `size` | string | ✅ | Tamanho |
 | `category` | string | ✅ | Categoria |
 | `updated` | string | ✅ | Data |
 | `author` | string | ➖ | Autor |
 | `downloads` | number | ➖ | Contagem (informativo) |
 | `minAndroid` | string | ➖ | Ex.: `Android 5.0+` |
+| `requiresShizuku` | boolean | ➖ | `true` se o app precisa do Shizuku |
 | `permissions` | string[] | ➖ | Lista de permissões |
 | `changelog` | object[] | ➖ | Histórico de versões |
 | `screenshots` | string[] | ➖ | Caminhos das screenshots |
 | `tags` | string[] | ➖ | Tags para busca |
 | `language` | string | ➖ | Idioma principal |
+| `website` | string (URL) | ➖ | Site oficial do app |
+| `sourceCode` | string (URL) | ➖ | Repositório de código fonte |
+
+#### Formato do `mirrors`
+
+```json
+"mirrors": [
+  {
+    "id": "buzzheavier",
+    "label": "BuzzHeavier",
+    "url": "https://buzzheavier.com/...",
+    "type": "direct"
+  },
+  {
+    "id": "gofile",
+    "label": "Gofile",
+    "url": "https://gofile.io/d/...",
+    "type": "direct"
+  }
+]
+```
+
+- `id` deve ser único dentro do array (slug).
+- `label` é o texto exibido no botão.
+- `type` pode ser `direct` (download direto) ou `page` (página intermediária com botão de download).
+- A UI mostra o `file` como botão primário (filled) e cada mirror como botão secundário (outline). Se `file` não existir, o primeiro mirror vira o botão primário.
 
 ---
 
