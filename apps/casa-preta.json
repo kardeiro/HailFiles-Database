@@ -2,8 +2,8 @@
   "id": "casa-preta",
   "name": "Casa Preta",
   "version": "1.9.16",
-  "description": "Casa Preta é um aplicativo Android que oferece uma experiência única de conteúdo multimídia. Descubra filmes, séries e muito mais.",
-  "longDescription": "Casa Preta é um aplicativo Android voltado para conteúdo multimídia, oferecendo uma biblioteca organizada de filmes, séries e outras mídias. A interface é otimizada para uso em dispositivos móveis, com navegação fluida por categorias, busca rápida e suporte a favoritos. Esta versão 1.9.16 traz melhorias de estabilidade e correções de bugs.",
+  "description": "Casa Preta é um aplicativo Android para desativar e gerenciar aplicativos do sistema e de usuário. Ele utiliza Shizuku para realizar operações avançadas sem necessidade de root, permitindo desativar apps com segurança.",
+  "longDescription": "Casa Preta é um aplicativo Android para desativar e gerenciar aplicativos do sistema e de usuário. Ele utiliza Shizuku para realizar operações avançadas sem necessidade de root, permitindo desativar apps com segurança. Esta versão 1.9.16 traz melhorias de estabilidade e correções de bugs.",
   "icon": "icons/casa-preta.png",
   "file": "https://github.com/kardeiro/HailFiles-Database/releases/download/v1.0.0/casa-preta-1.9.16.apk",
   "size": "2.2 MB",
@@ -32,6 +32,12 @@
     "screenshots/casa-preta-1.png",
     "screenshots/casa-preta-2.png"
   ],
-  "tags": ["multimídia", "filmes", "séries", "streaming"],
+  "tags": [
+    "shizuku",
+    "gerenciador",
+    "sistema",
+    "desativar apps",
+    "no root"
+  ],
   "language": "Português"
 }
