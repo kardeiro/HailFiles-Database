@@ -10,6 +10,15 @@
       "version": "1.9.16",
       "size": "2.2 MB",
       "updated": "2025-06-25"
+    },
+    {
+      "id": "shadps4",
+      "name": "shadPS4",
+      "category": "apps",
+      "icon": "icons/shadps4.png",
+      "version": "0.1.0-poc",
+      "size": "132 MB",
+      "updated": "2025-06-25"
     }
   ]
 }

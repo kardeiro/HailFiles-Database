@@ -1,0 +1,53 @@
+{
+  "id": "shadps4",
+  "name": "shadPS4",
+  "version": "0.1.0-poc",
+  "description": "Emulador de PlayStation 4 para Android — rode jogos de PS4 diretamente no seu dispositivo.",
+  "longDescription": "shadPS4 é um emulador de PlayStation 4 para Android, permitindo rodar jogos de PS4 no seu dispositivo Android. Esta versão inicial (0.1.0-poc) é uma prova de conceito que já consegue inicializar alguns títulos.\n\nCaracterísticas:\n\n• Emulação de PlayStation 4 em dispositivo Android\n• Suporte a GPU via Vulkan\n• Suporte a gamepad físico\n• Interface otimizada para dispositivos móveis\n\nNota: Esta é uma versão inicial (proof of concept). O desempenho e a compatibilidade com jogos podem variar significativamente.",
+  "icon": "icons/shadps4.png",
+  "file": "https://github.com/kardeiro/HailFiles-Database/releases/download/v0.1.0-shadps4-0.1.0-poc/shadPS4_0.1.0-poc.apk",
+  "size": "132 MB",
+  "category": "apps",
+  "updated": "2025-06-25",
+  "author": "shadPS4 Team",
+  "downloads": 0,
+  "minAndroid": "Android 7.0+",
+  "requiresShizuku": false,
+  "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "DUMP",
+    "INTERNET",
+    "MANAGE_EXTERNAL_STORAGE",
+    "READ_EXTERNAL_STORAGE",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_EXTERNAL_STORAGE"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0-poc",
+      "date": "2025-06-25",
+      "changes": [
+        "Versão inicial proof of concept",
+        "Suporte básico a inicialização de jogos",
+        "Renderização via Vulkan",
+        "Suporte a gamepad"
+      ]
+    }
+  ],
+  "screenshots": [
+    "screenshots/shadps4-1.png",
+    "screenshots/shadps4-2.png"
+  ],
+  "tags": [
+    "emulador",
+    "ps4",
+    "playstation",
+    "jogos",
+    "vulkan",
+    "gamepad"
+  ],
+  "language": "Português",
+  "website": "https://shadps4.net",
+  "sourceCode": "https://github.com/shadps4-project/shadPS4"
+}
