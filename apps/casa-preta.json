@@ -1,0 +1,37 @@
+{
+  "id": "casa-preta",
+  "name": "Casa Preta",
+  "version": "1.9.16",
+  "description": "Casa Preta é um aplicativo Android que oferece uma experiência única de conteúdo multimídia. Descubra filmes, séries e muito mais.",
+  "longDescription": "Casa Preta é um aplicativo Android voltado para conteúdo multimídia, oferecendo uma biblioteca organizada de filmes, séries e outras mídias. A interface é otimizada para uso em dispositivos móveis, com navegação fluida por categorias, busca rápida e suporte a favoritos. Esta versão 1.9.16 traz melhorias de estabilidade e correções de bugs.",
+  "icon": "icons/casa-preta.png",
+  "file": "https://github.com/kardeiro/HailFiles-Database/releases/download/v1.0.0/casa-preta-1.9.16.apk",
+  "size": "2.2 MB",
+  "category": "apps",
+  "updated": "2025-06-25",
+  "author": "Casa Preta",
+  "downloads": 0,
+  "minAndroid": "Android 5.0+",
+  "permissions": [
+    "Acesso à internet",
+    "Armazenamento interno",
+    "Manter dispositivo ativo"
+  ],
+  "changelog": [
+    {
+      "version": "1.9.16",
+      "date": "2025-06-25",
+      "changes": [
+        "Correções de estabilidade",
+        "Melhoria no desempenho de carregamento de mídia",
+        "Atualização de dependências internas"
+      ]
+    }
+  ],
+  "screenshots": [
+    "screenshots/casa-preta-1.png",
+    "screenshots/casa-preta-2.png"
+  ],
+  "tags": ["multimídia", "filmes", "séries", "streaming"],
+  "language": "Português"
+}

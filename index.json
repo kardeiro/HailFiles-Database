@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": "2025-06-25",
+  "apps": [
+    {
+      "id": "casa-preta",
+      "name": "Casa Preta",
+      "category": "apps",
+      "icon": "icons/casa-preta.png",
+      "version": "1.9.16",
+      "size": "2.2 MB",
+      "updated": "2025-06-25"
+    }
+  ]
+}

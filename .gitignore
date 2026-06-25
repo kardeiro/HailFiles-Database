@@ -1,0 +1,18 @@
+# Never commit APKs or large binaries to this repo
+*.apk
+*.apk.disabled
+*.xapk
+*.apks
+*.aab
+
+# Other binary archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# OS junk
+.DS_Store
+Thumbs.db
